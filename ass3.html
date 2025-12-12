@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fff;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 50px auto;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #444;
+        }
+
+        .services-wrapper {
+            display: flex;
+            gap: 30px;
+        }
+
+        /* Left Menu */
+        .services-menu {
+            width: 30%;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .service-item {
+            padding: 18px 20px;
+            border: 1px solid #e3e3e3;
+            background: #fff;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .service-item.active {
+            background: #5f8d63;
+            color: #fff;
+        }
+
+        .service-item:hover {
+            background: #f5f5f5;
+        }
+
+        /* Right Content */
+        .service-content {
+            width: 70%;
+        }
+
+        .service-content img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .service-content h3 {
+            margin-top: 15px;
+            font-size: 24px;
+            color: #333;
+        }
+
+        .service-content p {
+            margin-top: 10px;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        @media(max-width: 900px) {
+            .services-wrapper {
+                flex-direction: column;
+            }
+            .services-menu, .service-content {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <p style="text-align:center; color:#6c8c6c; font-size:13px; letter-spacing:2px;">OUR SERVICES</p>
+    <h2>We Can Help You With This Situation</h2>
+
+    <div class="services-wrapper">
+
+        <!-- Left Menu -->
+        <div class="services-menu">
+            <div class="service-item active">Relation Problem</div>
+            <div class="service-item">Couples Counseling</div>
+            <div class="service-item">Depression Treatment</div>
+            <div class="service-item">Family Problem</div>
+            <div class="service-item">Personal Problem</div>
+            <div class="service-item">Business Problem</div>
+        </div>
+
+        <!-- Right Content -->
+        <div class="service-content">
+            <img src="https://images.pexels.com/photos/4098205/pexels-photo-4098205.jpeg" alt="Relation Problem" />
+            <h3>Relation Problem</h3>
+            <p>
+                Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,
+                there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the
+                Semantics, a large language ocean.
+            </p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
